@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/taxa/osphranter-rufus",
+  "@id": "https://ns.civics.au/ecopunk/entity/taxa/osphranter-rufus",
   "slug": "osphranter-rufus",
   "title": "Red Kangaroo",
   "source_repo": "eco-intent",

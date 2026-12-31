@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 310400,
-    "path": "\\\\?\\C:\\github\\eco-intent\\osphranter-rufus\\dist\\osphranter-rufus.10d",
+    "path": "\\/?/<workspace>/eco-intent/osphranter-rufus/dist/osphranter-rufus.10d",
     "sha256": "93ea81b0db8a7e37efe84638952d085744bc2bfcce7b9032e11ea6e1df81daac"
   },
   "textures": {

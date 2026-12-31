@@ -3,7 +3,7 @@
   "name": "osphranter-rufus",
   "domain": "biosphere",
   "work_packet": "TW-23",
-  "entity_iri": "https://ecopunk.org/entity/taxa/osphranter-rufus",
+  "entity_iri": "https://ns.civics.au/ecopunk/entity/taxa/osphranter-rufus",
   "entry_source": "source/osphranter-rufus.vibe",
   "actuation_source": "source/actuation.vibe",
   "manifest": "manifest.q42.yaml",

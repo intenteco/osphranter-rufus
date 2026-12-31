@@ -1,5 +1,5 @@
 schema: "yaml-ld-q42/v2"
-"@id": "https://ecopunk.org/entity/taxa/osphranter-rufus"
+"@id": "https://ns.civics.au/ecopunk/entity/taxa/osphranter-rufus"
 "@type": "HypermediaAssetManifest"
 name: "osphranter-rufus"
 slug: "osphranter-rufus"
@@ -36,3 +36,18 @@ maturity_tier: "M0"
 provenance:
   was_derived_from: "urn:sha256:0c61f018bd3b6df9263b43796174f3143ba2f8eda7eaa05c8074eae4ebd87a26"
   pre_upgrade_sha256: "0c61f018bd3b6df9263b43796174f3143ba2f8eda7eaa05c8074eae4ebd87a26"
+
+spatial_boundaries:
+  aabb_min_m: [-0.2286, 0.0001, -1.0022]
+  aabb_max_m: [0.2286, 1.5077, 0.3304]
+  coordinate_frame: "right_handed_y_up_meters"
+
+multi_scale_layers:
+  - "L0Continuum"
+  - "L1RigidArticulatedPgaXpbd"
+  - "L2SoftBodyFluid"
+  - "L3MolecularChemical"
+  - "L4CellularBiological"
+  - "L5EcologicalGeomorphic"
+  - "L6QuantumPhysics"
+human_review_status: "PENDING_HUMAN_REVIEW"
