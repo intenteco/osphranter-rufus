@@ -3,23 +3,23 @@
     "active_harmonic_order": 12,
     "bounds_max": [
       0.22857600450515747,
-      1.5076600313186646,
-      0.3302820026874542
+      1.5077390670776367,
+      0.3305385410785675
     ],
     "bounds_min": [
       -0.22857600450515747,
-      0.0,
-      -1.0022029876708984
+      -3.208661382814171e-6,
+      -1.0021990537643433
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 2.9116127490997314,
+    "camera_distance": 2.9119277000427246,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      0.7538300156593323,
-      -0.3359605073928833
+      0.7538679242134094,
+      -0.3358302712440491
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 27,
     "lighting": {
@@ -44,80 +44,80 @@
     },
     "materials": "canonical-MAT1",
     "normals": "authored",
-    "requested_camera_distance": 2.9116127490997314,
+    "requested_camera_distance": 2.9119277000427246,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
-    "triangle_count": 21736,
-    "vertex_count": 10926,
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
+    "triangle_count": 15986,
+    "vertex_count": 8051,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 310400,
-    "path": "\\/?/<workspace>/eco-intent/osphranter-rufus/dist/osphranter-rufus.10d",
-    "sha256": "93ea81b0db8a7e37efe84638952d085744bc2bfcce7b9032e11ea6e1df81daac"
+    "bytes": 2276992,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\osphranter-rufus\\subd\\export\\osphranter-rufus-pbr.10d",
+    "sha256": "314321c385dafcbafa64f09776389a3780953f3d9274664aa3948225c0f0af31"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 346355,
-      "camera_distance_applied": 2.9116127490997314,
-      "camera_distance_requested": 2.9116127490997314,
+      "bytes": 4801261,
+      "camera_distance_applied": 2.9119277000427246,
+      "camera_distance_requested": 2.9119277000427246,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        0.7538300156593323,
-        -0.3359605073928833
+        0.7538679242134094,
+        -0.3358302712440491
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "faf7cd65c58d76e1aa3a9d1551b09ea57a296783a50fedf9c322b06a523ea862",
+      "sha256": "678f3ce996bdca9cfad58e2e5edb3fdc76959cbd7eb86922fc6772a02d8693c7",
       "width": 2048
     },
     {
-      "bytes": 291576,
-      "camera_distance_applied": 2.9116127490997314,
-      "camera_distance_requested": 2.9116127490997314,
+      "bytes": 4778455,
+      "camera_distance_applied": 2.9119277000427246,
+      "camera_distance_requested": 2.9119277000427246,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.7538300156593323,
-        -0.3359605073928833
+        0.7538679242134094,
+        -0.3358302712440491
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "3c021090aea97a238ff730f009ec15c9b9550e426c897fc968120e8c52a85976",
+      "sha256": "a1bb58eddde8570a8c7c6ce12a4976115cced86f8972db19248f7a6504cea6f2",
       "width": 2048
     },
     {
-      "bytes": 303926,
-      "camera_distance_applied": 2.9116127490997314,
-      "camera_distance_requested": 2.9116127490997314,
+      "bytes": 4787399,
+      "camera_distance_applied": 2.9119277000427246,
+      "camera_distance_requested": 2.9119277000427246,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        0.7538300156593323,
-        -0.3359605073928833
+        0.7538679242134094,
+        -0.3358302712440491
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "f3195ac0a836b7feaab9392b9e8233c749660e29ed04caeff0f30e3123a0eb5e",
+      "sha256": "87d075919353f5b5ca412e17bceeeef8b2928d73351f9767d58341f8940dcba9",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-23",
-  "slug": "osphranter-rufus",
-  "inspected_by_generator": false
+  ]
 }
