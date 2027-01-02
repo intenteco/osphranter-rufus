@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1346688,
-    "path": "\\\\?\\C:\\github\\eco-intent\\osphranter-rufus\\dist\\osphranter-rufus-pbr.10d",
+    "path": "osphranter-rufus/dist/osphranter-rufus-pbr.10d",
     "sha256": "a2323e54622f15376ce5a71fd221d9cbb4a6cd283285619099e1600d601122d1"
   },
   "textures": {
     "asset_key": "outputs/osphranter-rufus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\github\\eco-intent\\osphranter-rufus\\dist\\osphranter-rufus.hmc",
+    "hmc_path": "osphranter-rufus/dist/osphranter-rufus.hmc",
     "hmc_sha256": "b431f59f144119507715954467285a3a69a2083b1a8c01b31334dd29ad63cedc",
     "requested": 2,
     "resident": 2
