@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "absent-renderer-derived",
     "requested_camera_distance": 2.5936312675476074,
     "screen_space_ao_available": true,
@@ -61,20 +61,20 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1346688,
-    "path": "\\\\?\\C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_osphranter-rufus_vo7scyls\\osphranter-rufus-pbr.10d",
+    "path": "\\\\?\\C:\\github\\eco-intent\\osphranter-rufus\\dist\\osphranter-rufus-pbr.10d",
     "sha256": "a2323e54622f15376ce5a71fd221d9cbb4a6cd283285619099e1600d601122d1"
   },
   "textures": {
     "asset_key": "outputs/osphranter-rufus-pbr.10d",
     "auto_discovered": false,
-    "hmc_path": "C:\\Users\\Hp\\AppData\\Local\\Temp\\n10d_osphranter-rufus_vo7scyls\\stage\\osphranter-rufus.hmc",
+    "hmc_path": "C:\\github\\eco-intent\\osphranter-rufus\\dist\\osphranter-rufus.hmc",
     "hmc_sha256": "b431f59f144119507715954467285a3a69a2083b1a8c01b31334dd29ad63cedc",
     "requested": 2,
     "resident": 2
   },
   "views": [
     {
-      "bytes": 4905964,
+      "bytes": 712971,
       "camera_distance_applied": 2.5936312675476074,
       "camera_distance_requested": 2.5936312675476074,
       "camera_pitch": 0.2800000011920929,
@@ -85,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "3fb9e7a3328b4f8d08c82cca2935b528e173666785f545621c5c6109898d96ab",
-      "width": 2048
+      "height": 768,
+      "sha256": "90b7e689be8eafcb15e1541d35a5ef35ab6ddcdacbb3dc321fbb54148a0909d9",
+      "width": 768
     },
     {
-      "bytes": 4894054,
+      "bytes": 707989,
       "camera_distance_applied": 2.5936312675476074,
       "camera_distance_requested": 2.5936312675476074,
       "camera_pitch": 0.11999999731779099,
@@ -101,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "ac1ca6f11dfd205be7862e3ec2642d0ea88984439dbdbee29768bbbe25f39565",
-      "width": 2048
+      "height": 768,
+      "sha256": "55f36d81cadd82559e9c3ebc362b93ccc4dd3de8af1b814f2ca63a5027742e1b",
+      "width": 768
     },
     {
-      "bytes": 4811046,
+      "bytes": 693791,
       "camera_distance_applied": 2.5936312675476074,
       "camera_distance_requested": 2.5936312675476074,
       "camera_pitch": 0.11999999731779099,
@@ -117,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "c2ad240f016995db537cea093a3f9533a2cec4e383995aa850e8f82b3e39d2f6",
-      "width": 2048
+      "height": 768,
+      "sha256": "75d2d8b848cd110795b90ef14cf3167d55d410cee7002b7745276950c2d4e1a0",
+      "width": 768
     }
   ]
 }
